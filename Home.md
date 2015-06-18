@@ -23,7 +23,7 @@
 1. [`clone`](/maicol-dg/Cheating-Git/wiki#clone)
 1. [`push`](/maicol-dg/Cheating-Git/wiki#push)
 1. [`pull`](/maicol-dg/Cheating-Git/wiki#pull)
-1. [`fetch`](/maicol-dg/Cheating-Git/wiki#fetch)tk)
+1. [`fetch`](/maicol-dg/Cheating-Git/wiki#fetch)
 
 
 
