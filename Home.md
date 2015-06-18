@@ -4,7 +4,7 @@ Welcome to the Cheating-Git wiki!
 
 Cheating Git:
 
-1. [`init`](/maicol-dg/Cheating-Git#init)
+1. [`init`](/maicol-dg/Cheating-Git/wiki#init)
 
 
 
