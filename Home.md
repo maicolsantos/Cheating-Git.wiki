@@ -2,9 +2,11 @@ Welcome to the Cheating-Git wiki!
 
 
 
-Cheating Git:
+#### Cheating Git:
 
 1. [`init`](/maicol-dg/Cheating-Git/wiki#init)
+1. [`create_local`](/maicol-dg/Cheating-Git/wiki#create_local)
+1. [`status_git`](/maicol-dg/Cheating-Git/wiki#status_git)
 
 
 
@@ -19,7 +21,8 @@ git config --global user.email "email@email.com"
 ```
 
 
-#### `Criando Git Local`
+#### Criando Git Local
+#### `create_local`
 
 Navegue até a pasta onde você pretende criar seu projeto e inicie o Git
 ```
@@ -27,7 +30,8 @@ git init
 ```
 
 
-#### `Verificando Status Git`
+#### Verificando Status Git
+#### `status_git`
 
 ```
 git status
