@@ -24,7 +24,7 @@
 1. [`push`](/maicol-dg/Cheating-Git/wiki#push)
 1. [`pull`](/maicol-dg/Cheating-Git/wiki#pull)
 1. [`fetch`](/maicol-dg/Cheating-Git/wiki#fetch)
-
+1. [`helpers`](/maicol-dg/Cheating-Git/wiki#helpers)
 
 
 
@@ -283,4 +283,14 @@ git pull origin master
 git fetch origin nome_branch
 ```
 
+### `helpers`
+Open Git Bash and run the command if you want to completely disable SSL verification.
+
+```
+git config --global http.sslVerify false
+```
+Note: This solution opens you to attacks like man-in-the-middle attacks. Therefore turn on verification again as soon as possible:
+```
+git config --global http.sslVerify true
+```
 
